@@ -15,9 +15,4 @@ public class APIConstants {
     public static String APP_VWO_URL="http://app.vwo.com/login";
     // public static String BASE_URL=//Fetch this from Excel file
 
-
-
-
-
-
 }
